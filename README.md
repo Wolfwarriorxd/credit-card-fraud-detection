@@ -1,5 +1,7 @@
 # 💳 Credit Card Fraud Detection
 
+Author: Anish Deshmukh Roll No: ED23B005, IIT Madras
+
 An end-to-end, production-grade machine-learning system that detects fraudulent
 credit-card transactions. It trains and compares **Logistic Regression**,
 **Random Forest** and **XGBoost**, handles severe class imbalance with
